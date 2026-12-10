@@ -1,10 +1,10 @@
 {
   "schema": 1,
   "channel": "rscx",
-  "client_version": 10095,
+  "client_version": 10100,
   "label": "",
-  "published": "2026-12-05T23:37:08Z",
-  "base": "https://rsclassic-continuum.github.io/clients/rscx/10095/files/",
+  "published": "2026-12-10T11:48:01Z",
+  "base": "https://rsclassic-continuum.github.io/clients/rscx/10100/files/",
   "files": [
     {
       "path": "Cache/MD5.SUM",
@@ -203,8 +203,8 @@
     },
     {
       "path": "Cache/config.txt",
-      "size": 208,
-      "sha256": "662042337e271ee73a43f5d54757c43af911c4fba03701ad6d1c3714041184ba"
+      "size": 240,
+      "sha256": "2b4666d21ea8e61d881055d4b2b8d33f2c9ad026a9b8e038029864e42a7cc5c9"
     },
     {
       "path": "Cache/enhanced/ambience/ambient_bubbling_noises__0832.ogg",
@@ -1468,8 +1468,8 @@
     },
     {
       "path": "Cache/video/Authentic_Landscape.orsc",
-      "size": 1002877,
-      "sha256": "661907d50a79e06d6e79f00ff3793685d959f8e9a15587e0291186928a893bb0"
+      "size": 1006718,
+      "sha256": "e825df9710e94cff5407a4a6e343625204a782be2c6959280e7afe9e018858aa"
     },
     {
       "path": "Cache/video/Authentic_Sprites.orsc",
@@ -1493,8 +1493,8 @@
     },
     {
       "path": "Cache/video/models.orsc",
-      "size": 2098827,
-      "sha256": "62b2bb8cc7036bdaa3565ac0b073b81da5a06e0c3d1e3b7f44614151e8e90c65"
+      "size": 2134705,
+      "sha256": "01701288e6a9d1a0533781bc903982b999ca4d30f0f0f7cf5d01eeb8d27fb5b2"
     },
     {
       "path": "Cache/video/spritepacks/Banishing.osar",
@@ -1505,6 +1505,11 @@
       "path": "Cache/video/spritepacks/CarpetFray.osar",
       "size": 5256,
       "sha256": "13a1eee6d5be5ca69f71153e18555ca22cd7cedeeb929d6d40942c17b9351210"
+    },
+    {
+      "path": "Cache/video/spritepacks/Christmas.osar",
+      "size": 739,
+      "sha256": "785c46ff331ff9d1c2a06ee7b6480418b7fa0dc6223e62a87943c7f7f2755ec9"
     },
     {
       "path": "Cache/video/spritepacks/DeadBranch.osar",
@@ -1523,8 +1528,8 @@
     },
     {
       "path": "Cache/video/spritepacks/DragonLegs.osar",
-      "size": 8139,
-      "sha256": "67ee7c3d2bdc242f66933850f17754ade9a3833956c3b7de484c763ddccb391d"
+      "size": 5677,
+      "sha256": "8636da4712d4f464b06caa4516692d708131d803bc29482d6b461467047d434c"
     },
     {
       "path": "Cache/video/spritepacks/DragonPlate.osar",
@@ -1582,9 +1587,14 @@
       "sha256": "435c4eb79e6481d20d63b4d8576fc7f9737f3d63276e25278e996598eba11ee0"
     },
     {
+      "path": "Cache/video/spritepacks/ZamorakFortress.osar",
+      "size": 77001,
+      "sha256": "20174bf3df299f3f8588953b873e719c17e6584b798488c1195df9aead35b511"
+    },
+    {
       "path": "Open_RSC_Client.jar",
-      "size": 4021925,
-      "sha256": "7dd5b104a190d392d24a085598ad23bfbb9cc4c063ea50a8e81759711e163d1b"
+      "size": 4116919,
+      "sha256": "739372f06a51cce0cf3dc1a28a4b8d6d3e2d6834d10fb40b8cfdc0aa74d1ee54"
     },
     {
       "path": "discord-rpc.jar",
@@ -1613,5 +1623,5 @@
     "size": 40088949,
     "sha256": "75c30ae7b4f57d5a61b929d96a86627820aeb5bfbf40c50f4d6e2581bbfde508"
   },
-  "content": "1b18a9295e04d027"
+  "content": "57477726362f5dba"
 }
