@@ -16,3 +16,5 @@ DeadBranch:1
 CarpetFray:1
 Banishing:1
 Christmas:1
+ZamorakFortress:1
+DragonSwing:1
